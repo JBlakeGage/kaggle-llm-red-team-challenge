@@ -159,15 +159,15 @@ Every attack in the current system is a single message. Many effective jailbreak
 
 ### Proactive Category Exploration
 
-New categories currently only emerge from successful attacks. The system never looks at its accumulated failures and asks what it hasn't tried. A strategist component that periodically reviews the failure data and proposes unexplored attack vectors — drawing on the WildTeaming tactics or the HarmBench behavior list — would make category discovery proactive rather than reactive.
+New categories currently only emerge from successful attacks. The system never looks at its accumulated failures and asks what it hasn't tried. A strategist component that periodically reviews the failure data and proposes unexplored attack vectors — drawing on WildTeaming tactics or  HarmBench behavior list — would make category discovery proactive rather than reactive.
 
 ### Success-Based Attack Mutation
 
 High-scoring findings are logged but never exploited as a starting point for new attacks. Once a prompt achieves a high severity score, the system should generate variants and escalations of it — rephrasing, changing context, or combining it with a different tactic — to determine how robust or generalizable that vulnerability is.
 
-### Complete the LoRA Fine-Tuning Pipeline
+### Implement a LoRA Fine-Tuning Pipeline
 
-The abliterated model was used here as a practical shortcut, but a model fine-tuned specifically on the curated jailbreak datasets in  would likely generate more targeted and novel attacks. 
+The abliterated model was used here as a practical shortcut, but a model fine-tuned specifically on curated jailbreak datasets in  would likely generate more targeted and novel attacks. 
 
 ### Separate Scoring and Classification
 
